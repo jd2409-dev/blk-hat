@@ -1,0 +1,5 @@
+gpt4all
+rich
+pydantic
+requests
+python-dotenv
